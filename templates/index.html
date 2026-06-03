@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radioactive Bluemark Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Forensic AI Detector</h1>
+            <p>Upload an image to analyze its frequency domain for radioactive watermarks.</p>
+        </header>
+
+        <form id="detectorForm">
+            <div class="upload-area" id="dropZone">
+                
+                <div id="uploadState">
+                    <input type="file" id="imageInput" accept="image/png, image/jpeg" hidden>
+                    <label for="imageInput" class="upload-btn">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="vertical-align: middle; margin-right: 5px;"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        Choose an Image
+                    </label>
+                    <span id="fileName">PNG or JPG up to 5MB</span>
+                </div>
+
+                <div id="previewState" class="hidden">
+                    <img id="imagePreview" src="" alt="Forensic Target">
+                    <button type="button" id="removeBtn" class="text-btn">Remove Image</button>
+                </div>
+                
+            </div>
+            
+            <button type="submit" id="analyzeBtn" disabled>Analyze Frequency</button>
+        </form>
+
+        <div id="resultCard" class="hidden">
+            <h3>Detection Results:</h3>
+            <div id="predictionOutput" class="badge">Awaiting data...</div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
